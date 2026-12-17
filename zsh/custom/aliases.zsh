@@ -52,3 +52,7 @@ alias py="python3"
 
 # opencode
 alias oc="opencode"
+
+#nodemon
+alias nm="nodemon"
+alias nmw="nodemon --watch"
